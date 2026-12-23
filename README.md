@@ -35,9 +35,10 @@ this template.
 - **`km_wachter.py` / `fleet_report.py`** — the two core modules with the hidden bugs.
 - **`config_loader.py` / `fleet_utils.py` / `log_util.py`** — 2013-era helper modules: dated
   style, dead code, and at least one more quiet problem no test catches.
-- **`settings.cfg`** — the maintenance rules, read at runtime. The values must not change.
+- **`settings.cfg`** — the maintenance rules, read at runtime by `km_wachter.py` (the single source of the rule values). The values must not change.
 - **`test_km_wachter.py` / `test_fleet_report.py`** — the test suite (currently red).
-- **`analyze.py`** — the "make it smarter" capstone: a data-driven breakdown-risk analysis.
+- **`analyze.py`** — the "make it smarter" capstone: a data-driven breakdown-risk analysis
+  (run `python analyze.py`; needs pandas).
 - **`fleet_history.csv`** — 120 labelled cars for the analysis step.
 - **`NOTES.md`** — write this yourself: what your AI agent got wrong that you caught.
 
